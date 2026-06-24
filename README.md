@@ -5,13 +5,13 @@ A data analysis project exploring the relationship between sleep patterns, lifes
 ---
 
 ## 📁 Project Structure
-
-```
 sleep-health-analysis/
+
 ├── Sleep_Lifestyle_Health_Analysis.ipynb   # Main analysis notebook
+
 ├── Sleep_health_and_lifestyle_dataset.csv  # Dataset
+
 └── README.md                               # Project documentation
-```
 
 ---
 
@@ -77,25 +77,25 @@ sleep-health-analysis/
 ## ▶️ How to Run
 
 1. Clone the repository:
-   ```bash
-   git clone https://github.com/<your-username>/sleep-health-analysis.git
+```bash
+   git clone https://github.com/vishalkhade25/sleep-health-analysis.git
    cd sleep-health-analysis
-   ```
+```
 
 2. Open the notebook in Google Colab or Jupyter:
-   ```bash
+```bash
    jupyter notebook Sleep_Lifestyle_Health_Analysis.ipynb
-   ```
+```
 
 3. Make sure required libraries are installed:
-   ```bash
+```bash
    pip install numpy pandas matplotlib seaborn
-   ```
+```
 
 4. Update the dataset path in the notebook if running locally:
-   ```python
+```python
    df = pd.read_csv('Sleep_health_and_lifestyle_dataset.csv')
-   ```
+```
 
 ---
 
@@ -103,19 +103,10 @@ sleep-health-analysis/
 
 This project is part of my **SBT (Skill Based Training) — Analyzing Datasets** coursework, where I explored multiple real-world datasets using Python data analysis libraries.
 
-Other projects in this series:
-- IPL Analysis
-- Mobile Phone Analysis
-- AI Job Market Analysis
-- Global Terrorism Analysis
-- Global Security Analysis
-- CarDekho Data Analysis
-- Superstore Sales Analysis
-
 ---
 
 ## 👤 Author
 
 **Vishal**  
 BTech in Information Technology (IT) — Third Year  
-[GitHub](https://github.com/<your-username>)
+[GitHub](https://github.com/vishalkhade25)
